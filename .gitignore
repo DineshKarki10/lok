@@ -1,0 +1,14 @@
+# Local secrets and configuration
+.env
+
+# Sample notes are local only
+notes/**/*.pdf
+
+# Usage and feedback logs
+logs.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
